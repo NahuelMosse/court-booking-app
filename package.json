@@ -6,6 +6,6 @@
     "emulators": "firebase emulators:start --only auth --project demo-clubnahuelmosse"
   },
   "devDependencies": {
-    "firebase-tools": "^15.38.1"
+    "firebase-tools": "^15.39.0"
   }
 }
